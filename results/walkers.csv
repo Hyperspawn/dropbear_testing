@@ -1,0 +1,5 @@
+walker,checkpoint,build,hands,standing_weakest_side_mps,standing_1mps_survived_of_16,walking_weakest_side_mps,walking_1mps_survived_of_16,walking_1p2mps_survived_of_16,flat_m_of_4,terrain_cells_of_36,stairs_up_cm,stairs_down_cm,source
+vel_rough_v4_safe,10950,Build B,none,0.2,4,0.4,9,4,3.7,23,8-11,8-11,dropbear-wbc docs/RESULTS.md 2026-10-19 / 2026-10-20
+vel_push_v4,16050,Build B,none,0.8,13,0.8,12,7,3.7,23,5-8,5-8,dropbear-wbc docs/RESULTS.md cloud session 8
+vel_push_hard_v4,16050,Build B,none,0.8,15,0.8,14,7,2.4-2.8,21,none,14-17,dropbear-wbc docs/RESULTS.md cloud session 8
+vel_scratch_v4,4800,Build B,none,0.6,5,0.6,0,0,2.7,14,none,5-8,dropbear-wbc docs/RESULTS.md cloud session 8
