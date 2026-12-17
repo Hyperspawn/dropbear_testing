@@ -56,7 +56,9 @@ def main() -> int:
     elif a.suite == "gate":
         if not a.telemetry:
             raise SystemExit("--telemetry is required")
-        cmd = [sys.executable, "tools/telemetry_issue_scan.py", "--telemetry", a.telemetry]
+        cmd = [sys.executable, "tools/telemetry_issue_scan.py", a.telemetry]
+        if a.out:
+            cmd += ["--json", a.out]
     else:
         if not a.pair:
             raise SystemExit("--pair <reference.npz> <rollout.npz> is required")
